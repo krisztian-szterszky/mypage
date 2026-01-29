@@ -1,0 +1,55 @@
+<svg viewBox="0 0 110 110" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="110" height="110" fill="transparent"/>
+  
+  <!-- Main icon group - simplified and larger -->
+  <g transform="translate(55, 35)">
+    <!-- Human figure - simplified -->
+    <!-- Head -->
+    <circle cx="0" cy="0" r="8" fill="#51636D"/>
+    
+    <!-- Body - simplified trapezoid -->
+    <path d="M -6,8 L -6,20 L 6,20 L 6,8 Z" fill="#51636D"/>
+    
+    <!-- Arms with connection points -->
+    <line x1="-6" y1="12" x2="-18" y2="12" stroke="#51636D" stroke-width="3" stroke-linecap="round"/>
+    <line x1="6" y1="12" x2="18" y2="12" stroke="#51636D" stroke-width="3" stroke-linecap="round"/>
+    
+    <!-- Digital nodes - bright yellow for visibility -->
+    <circle cx="-18" cy="12" r="3" fill="#F4D740"/>
+    <circle cx="18" cy="12" r="3" fill="#F4D740"/>
+    
+    <!-- Simple circuit lines -->
+    <line x1="-18" y1="12" x2="-25" y2="6" stroke="#A9B3B8" stroke-width="1.5"/>
+    <line x1="-18" y1="12" x2="-25" y2="18" stroke="#A9B3B8" stroke-width="1.5"/>
+    <line x1="18" y1="12" x2="25" y2="6" stroke="#A9B3B8" stroke-width="1.5"/>
+    <line x1="18" y1="12" x2="25" y2="18" stroke="#A9B3B8" stroke-width="1.5"/>
+    
+    <!-- End nodes -->
+    <circle cx="-25" cy="6" r="2" fill="#DDB301"/>
+    <circle cx="-25" cy="18" r="2" fill="#DDB301"/>
+    <circle cx="25" cy="6" r="2" fill="#DDB301"/>
+    <circle cx="25" cy="18" r="2" fill="#DDB301"/>
+    
+    <!-- Glow effect on head -->
+    <circle cx="0" cy="0" r="8" fill="#F4D740" opacity="0.25"/>
+  </g>
+  
+  <!-- Name - larger, bold, two lines -->
+  <text x="55" y="68" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#28313A" text-anchor="middle">
+    Szterszky
+  </text>
+  <text x="55" y="79" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#28313A" text-anchor="middle">
+    Krisztián
+  </text>
+  
+  <!-- Tagline - smaller but readable -->
+  <text x="55" y="91" font-family="Arial, sans-serif" font-size="7" font-weight="400" fill="#51636D" text-anchor="middle">
+    Virtuális Asszisztens
+  </text>
+  
+  <!-- Decorative elements -->
+  <line x1="20" y1="97" x2="45" y2="97" stroke="#F4D740" stroke-width="1.5"/>
+  <line x1="65" y1="97" x2="90" y2="97" stroke="#F4D740" stroke-width="1.5"/>
+  <circle cx="55" cy="97" r="1.5" fill="#DDB301"/>
+</svg>

@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Modern Elektronikai Webshop</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="contact-info">
+                    <span><i class="fas fa-phone"></i> +36 20 123 4567</span>
+                    <span><i class="fas fa-envelope"></i> info@techstore.hu</span>
+                </div>
+                <div class="user-actions">
+                    <a href="#"><i class="fas fa-user"></i> Bejelentkezés</a>
+                    <a href="#"><i class="fas fa-heart"></i> Kedvencek</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-laptop"></i>
+                    <span>TechStore</span>
+                </div>
+
+                <div class="search-bar">
+                    <input type="text" placeholder="Mit keresel?">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+
+                <div class="header-actions">
+                    <div class="cart">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-badge">3</span>
+                        <span class="cart-text">Kosár</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="#" class="active"><i class="fas fa-home"></i> Főoldal</a></li>
+                <li><a href="#"><i class="fas fa-laptop"></i> Laptopok</a></li>
+                <li><a href="#"><i class="fas fa-mobile-alt"></i> Telefonok</a></li>
+                <li><a href="#"><i class="fas fa-headphones"></i> Audio</a></li>
+                <li><a href="#"><i class="fas fa-camera"></i> Kamerák</a></li>
+                <li><a href="#"><i class="fas fa-gamepad"></i> Gaming</a></li>
+                <li><a href="#" class="sale"><i class="fas fa-fire"></i> Akciók</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section class="hero-banner">
+        <div class="container">
+            <div class="banner-content">
+                <span class="badge">ÚJ KOLLEKCIÓ</span>
+                <h1>Nyári Akció</h1>
+                <p>Akár -50% kedvezmény a kiválasztott termékekre</p>
+                <button class="btn btn-primary">Vásárolj most</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Népszerű Kategóriák</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>Laptopok</h3>
+                    <p>120+ termék</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Telefonok</h3>
+                    <p>200+ termék</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-headphones"></i>
+                    </div>
+                    <h3>Audio</h3>
+                    <p>85+ termék</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>Kamerák</h3>
+                    <p>50+ termék</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3>Gaming</h3>
+                    <p>150+ termék</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-tv"></i>
+                    </div>
+                    <h3>TV & Monitor</h3>
+                    <p>90+ termék</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Kiemelt Termékek</h2>
+                <div class="filter-buttons">
+                    <button class="filter-btn active">Összes</button>
+                    <button class="filter-btn">Új</button>
+                    <button class="filter-btn">Akciós</button>
+                    <button class="filter-btn">Bestseller</button>
+                </div>
+            </div>
+
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-badge sale">-30%</div>
+                    <div class="product-image">
+                        <i class="fas fa-laptop product-icon"></i>
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Dell XPS 15 Laptop</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(124)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="old-price">449.990 Ft</span>
+                            <span class="price">314.990 Ft</span>
+                        </div>
+                        <button class="btn btn-cart"><i class="fas fa-shopping-cart"></i> Kosárba</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-badge new">ÚJ</div>
+                    <div class="product-image">
+                        <i class="fas fa-mobile-alt product-icon"></i>
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>iPhone 15 Pro Max</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(256)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">599.990 Ft</span>
+                        </div>
+                        <button class="btn btn-cart"><i class="fas fa-shopping-cart"></i> Kosárba</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-headphones product-icon"></i>
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Sony WH-1000XM5</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(189)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">129.990 Ft</span>
+                        </div>
+                        <button class="btn btn-cart"><i class="fas fa-shopping-cart"></i> Kosárba</button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-badge sale">-25%</div>
+                    <div class="product-image">
+                        <i class="fas fa-gamepad product-icon"></i>
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>PlayStation 5</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(342)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="old-price">199.990 Ft</span>
+                            <span class="price">149.990 Ft</span>
+                        </div>
+                        <button class="btn btn-cart"><i class="fas fa-shopping-cart"></i> Kosárba</button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-camera product-icon"></i>
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Canon EOS R6</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(78)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">899.990 Ft</span>
+                        </div>
+                        <button class="btn btn-cart"><i class="fas fa-shopping-cart"></i> Kosárba</button>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-badge new">ÚJ</div>
+                    <div class="product-image">
+                        <i class="fas fa-tablet-alt product-icon"></i>
+                        <div class="product-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i></button>
+                            <button class="action-btn"><i class="fas fa-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>iPad Pro 12.9"</h3>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(201)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">449.990 Ft</span>
+                        </div>
+                        <button class="btn btn-cart"><i class="fas fa-shopping-cart"></i> Kosárba</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <i class="fas fa-shipping-fast"></i>
+                    <h3>Gyors Szállítás</h3>
+                    <p>1-2 napos kiszállítás</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-undo"></i>
+                    <h3>30 Napos Csere</h3>
+                    <p>Ingyenes visszaküldés</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-lock"></i>
+                    <h3>Biztonságos Fizetés</h3>
+                    <p>SSL titkosítás</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-headset"></i>
+                    <h3>24/7 Ügyfélszolgálat</h3>
+                    <p>Mindig rendelkezésre állunk</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-laptop"></i> TechStore</h3>
+                    <p>A legjobb elektronikai termékek egy helyen</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Vásárlóknak</h4>
+                    <ul>
+                        <li><a href="#">Szállítási információk</a></li>
+                        <li><a href="#">Visszaküldési feltételek</a></li>
+                        <li><a href="#">ÁSZF</a></li>
+                        <li><a href="#">Adatvédelem</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Rólunk</h4>
+                    <ul>
+                        <li><a href="#">Cégünkről</a></li>
+                        <li><a href="#">Karrier</a></li>
+                        <li><a href="#">Sajtó</a></li>
+                        <li><a href="#">Kapcsolat</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Kapcsolat</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +36 20 123 4567</li>
+                        <li><i class="fas fa-envelope"></i> info@techstore.hu</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Budapest, Tech utca 1.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 TechStore. Minden jog fenntartva. | Demo projekt - Készítette: Szterszky Krisztián</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

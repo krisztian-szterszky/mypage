@@ -1,0 +1,22 @@
+# PHPMailer Telepítési Útmutató
+
+## Módszer 1: Composer (SSH szükséges)
+
+Ha van SSH hozzáférésed:
+
+```bash
+cd /path/to/your/project
+composer require phpmailer/phpmailer
+```
+
+## Módszer 2: Manuális letöltés (Ajánlott tarhely.hu-hoz)
+
+1. Töltsd le: https://github.com/PHPMailer/PHPMailer/archive/refs/heads/master.zip
+2. Csomagold ki
+3. Másold fel FTP-vel a "phpmailer" mappát ide:
+   /public_html/appointments/phpmailer/
+
+## Módszer 3: Direct download (Egyszerű)
+
+Használd az alábbi előre konfigurált email_smtp.php fájlt,
+ami tartalmazza a szükséges PHPMailer fájlokat.

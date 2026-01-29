@@ -1,0 +1,286 @@
+# ==========================================
+# .htaccess for Szterszky Krisztián Website
+# Apache Configuration File
+# ==========================================
+
+# Enable Rewrite Engine
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+
+    # Force HTTPS (SSL) - BUT NOT for backend API in development
+    RewriteCond %{HTTPS} off
+    RewriteCond %{REQUEST_URI} !^/Frontend/claude1/backend/ [NC]
+    RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+    # Force WWW (optional - choose one)
+    # RewriteCond %{HTTP_HOST} !^www\. [NC]
+    # RewriteRule ^(.*)$ https://www.%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+    # OR Force non-WWW (recommended for this site)
+    RewriteCond %{HTTP_HOST} ^www\.(.*)$ [NC]
+    RewriteRule ^(.*)$ https://%1/$1 [R=301,L]
+
+    # Remove trailing slash (optional)
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_URI} (.+)/$
+    RewriteRule ^ %1 [R=301,L]
+</IfModule>
+
+# ==========================================
+# Security Headers
+# ==========================================
+
+<IfModule mod_headers.c>
+    # Prevent clickjacking
+    Header set X-Frame-Options "SAMEORIGIN"
+
+    # XSS Protection
+    Header set X-XSS-Protection "1; mode=block"
+
+    # Prevent MIME type sniffing
+    Header set X-Content-Type-Options "nosniff"
+
+    # Referrer Policy
+    Header set Referrer-Policy "strict-origin-when-cross-origin"
+
+    # Content Security Policy (adjusted for reCAPTCHA, Analytics, and MailerLite)
+    Header set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdnjs.cloudflare.com https://assets.mailerlite.com https://assets.mlcdn.com https://groot.mailerlite.com https://www.googletagmanager.com https://www.google.com https://www.gstatic.com https://www.google-analytics.com https://www.recaptcha.net; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://assets.mailerlite.com https://assets.mlcdn.com https://fonts.mailerlite.com; img-src 'self' data: https: http:; font-src 'self' data: https://cdnjs.cloudflare.com https://assets.mlcdn.com https://fonts.mailerlite.com; connect-src 'self' https://assets.mailerlite.com https://connect.mailerlite.com https://groot.mailerlite.com https://www.google-analytics.com https://region1.google-analytics.com https://www.google.com https://www.gstatic.com https://www.recaptcha.net; frame-src 'self' https://www.google.com https://www.recaptcha.net;"
+
+    # Permissions Policy
+    Header set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+
+    # Remove server signature
+    Header unset Server
+    Header unset X-Powered-By
+</IfModule>
+
+# ==========================================
+# MIME Types
+# ==========================================
+
+<IfModule mod_mime.c>
+    AddType text/html .html .htm
+    AddType text/css .css
+    AddType application/javascript .js
+    AddType application/json .json
+    AddType image/svg+xml .svg .svgz
+    AddType image/x-icon .ico
+    AddType image/webp .webp
+    AddType font/woff2 .woff2
+    AddType font/woff .woff
+    AddType font/ttf .ttf
+    AddType font/otf .otf
+    AddType application/xml .xml
+</IfModule>
+
+# ==========================================
+# Compression (Gzip)
+# ==========================================
+
+<IfModule mod_deflate.c>
+    # Compress HTML, CSS, JavaScript, Text, XML and fonts
+    AddOutputFilterByType DEFLATE text/html
+    AddOutputFilterByType DEFLATE text/css
+    AddOutputFilterByType DEFLATE text/javascript
+    AddOutputFilterByType DEFLATE application/javascript
+    AddOutputFilterByType DEFLATE application/x-javascript
+    AddOutputFilterByType DEFLATE text/xml
+    AddOutputFilterByType DEFLATE application/xml
+    AddOutputFilterByType DEFLATE application/xhtml+xml
+    AddOutputFilterByType DEFLATE application/rss+xml
+    AddOutputFilterByType DEFLATE text/plain
+    AddOutputFilterByType DEFLATE image/svg+xml
+    AddOutputFilterByType DEFLATE application/json
+    AddOutputFilterByType DEFLATE font/ttf
+    AddOutputFilterByType DEFLATE font/otf
+    AddOutputFilterByType DEFLATE font/woff
+    AddOutputFilterByType DEFLATE font/woff2
+</IfModule>
+
+# ==========================================
+# Browser Caching
+# ==========================================
+
+<IfModule mod_expires.c>
+    ExpiresActive On
+
+    # Default expiration: 1 hour
+    ExpiresDefault "access plus 1 hour"
+
+    # HTML
+    ExpiresByType text/html "access plus 0 seconds"
+
+    # CSS
+    ExpiresByType text/css "access plus 1 year"
+
+    # JavaScript
+    ExpiresByType application/javascript "access plus 1 year"
+    ExpiresByType text/javascript "access plus 1 year"
+
+    # Images
+    ExpiresByType image/gif "access plus 1 year"
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+    ExpiresByType image/svg+xml "access plus 1 year"
+    ExpiresByType image/x-icon "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
+
+    # Fonts
+    ExpiresByType font/ttf "access plus 1 year"
+    ExpiresByType font/otf "access plus 1 year"
+    ExpiresByType font/woff "access plus 1 year"
+    ExpiresByType font/woff2 "access plus 1 year"
+
+    # Documents
+    ExpiresByType application/pdf "access plus 1 month"
+
+    # Manifest files
+    ExpiresByType application/manifest+json "access plus 1 week"
+    ExpiresByType text/cache-manifest "access plus 0 seconds"
+</IfModule>
+
+<IfModule mod_headers.c>
+    # Cache-Control headers
+    <FilesMatch "\.(ico|jpe?g|png|gif|webp|svg|css|js|woff2?|ttf|otf)$">
+        Header set Cache-Control "public, max-age=31536000, immutable"
+    </FilesMatch>
+
+    <FilesMatch "\.(html|htm)$">
+        Header set Cache-Control "no-cache, no-store, must-revalidate"
+    </FilesMatch>
+</IfModule>
+
+# ==========================================
+# PHP Settings (if applicable)
+# ==========================================
+
+<IfModule mod_php7.c>
+    # Disable directory browsing
+    php_flag display_errors Off
+    php_value upload_max_filesize 10M
+    php_value post_max_size 10M
+    php_value max_execution_time 300
+    php_value max_input_time 300
+</IfModule>
+
+# ==========================================
+# Error Pages
+# ==========================================
+
+# Custom error pages (create these files)
+# ErrorDocument 400 /errors/400.html
+# ErrorDocument 401 /errors/401.html
+# ErrorDocument 403 /errors/403.html
+ErrorDocument 404 /index.html
+# ErrorDocument 500 /errors/500.html
+
+# ==========================================
+# Directory Protection
+# ==========================================
+
+# Disable directory browsing
+Options -Indexes
+
+# Disable server signature
+ServerSignature Off
+
+# Protect sensitive files
+<FilesMatch "^\.">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+<FilesMatch "(^#.*#|\.(bak|conf|dist|fla|in[ci]|log|psd|sh|sql|sw[op])|~)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Protect .htaccess and .htpasswd
+<Files ~ "^\.ht">
+    Order allow,deny
+    Deny from all
+</Files>
+
+# ==========================================
+# File Upload Protection
+# ==========================================
+
+# Disable execution of scripts in uploads directory (if you have one)
+# <Directory "/path/to/uploads">
+#     php_flag engine off
+#     Options -ExecCGI
+#     AddHandler cgi-script .php .php3 .php4 .phtml .pl .py .jsp .asp .htm .shtml .sh .cgi
+# </Directory>
+
+# ==========================================
+# Performance Optimization
+# ==========================================
+
+# Enable KeepAlive
+<IfModule mod_headers.c>
+    Header set Connection keep-alive
+</IfModule>
+
+# ==========================================
+# URL Rewriting (if needed for clean URLs)
+# ==========================================
+
+# Example: Redirect old pages to new pages
+# Redirect 301 /old-page.html /new-page.html
+
+# Example: Remove .html extension
+# RewriteCond %{REQUEST_FILENAME} !-d
+# RewriteCond %{REQUEST_FILENAME}\.html -f
+# RewriteRule ^(.*)$ $1.html [L]
+
+# ==========================================
+# CORS (Cross-Origin Resource Sharing)
+# ==========================================
+
+# Allow fonts from any origin (if needed)
+<FilesMatch "\.(ttf|otf|eot|woff|woff2)$">
+    <IfModule mod_headers.c>
+        Header set Access-Control-Allow-Origin "*"
+    </IfModule>
+</FilesMatch>
+
+# ==========================================
+# Block Bad Bots (optional)
+# ==========================================
+
+# <IfModule mod_rewrite.c>
+#     RewriteCond %{HTTP_USER_AGENT} ^.*(bot|crawler|spider|scraper|wget|curl).*$ [NC]
+#     RewriteRule ^.*$ - [F,L]
+# </IfModule>
+
+# ==========================================
+# Prevent Hotlinking (optional)
+# ==========================================
+
+# <IfModule mod_rewrite.c>
+#     RewriteCond %{HTTP_REFERER} !^$
+#     RewriteCond %{HTTP_REFERER} !^https://(www\.)?szterszkykristian\.hu [NC]
+#     RewriteRule \.(jpg|jpeg|png|gif|svg)$ - [F,NC,L]
+# </IfModule>
+
+# ==========================================
+# Notes
+# ==========================================
+
+# 1. Test thoroughly after deployment
+# 2. Adjust CSP policy based on your needs
+# 3. Enable HTTPS before forcing it in rewrite rules
+# 4. Create custom error pages for better UX
+# 5. Monitor server logs for issues
+
+# ==========================================
+# END OF .htaccess
+# ==========================================
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php82” package as the default “PHP” programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php82 .php .php8 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit

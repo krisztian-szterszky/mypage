@@ -1,0 +1,62 @@
+# robots.txt for https://www.szterszkykrisztian.hu/
+
+# Allow all robots to access the site
+User-agent: *
+Allow: /
+
+# Disallow access to specific directories (if any)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /temp/
+Disallow: /backup/
+Disallow: /config.php
+Disallow: /.env
+
+# Allow important pages and resources
+Allow: /blog/
+Allow: /reviews/
+Allow: /*.css$
+Allow: /*.js$
+Allow: /images/
+
+# Sitemap location (dynamic sitemap with blog posts)
+Sitemap: https://www.szterszkykrisztian.hu/sitemap.php
+
+# Crawl-delay (optional - adjust if needed)
+# Crawl-delay: 10
+
+# Specific rules for different crawlers (optional)
+
+# Google
+User-agent: Googlebot
+Allow: /
+
+# Bing
+User-agent: Bingbot
+Allow: /
+
+# Yahoo
+User-agent: Slurp
+Allow: /
+
+# Facebook
+User-agent: facebookexternalhit
+Allow: /
+
+# Twitter
+User-agent: Twitterbot
+Allow: /
+
+# Block bad bots (optional - add as needed)
+User-agent: AhrefsBot
+Crawl-delay: 30
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: SemrushBot
+Crawl-delay: 30
+
+# Note: Adjust these rules based on your specific needs
+# More permissive rules = better SEO but more server load
+# More restrictive rules = less server load but potentially worse SEO

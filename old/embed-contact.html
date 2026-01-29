@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kapcsolat - Szterszky Krisztián</title>
+    <link rel="stylesheet" href="style.css?v=1.8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { background: transparent; margin: 0; padding: 0; }
+        .section { background: #0f172a; color: #fff; }
+        .section:hover { background: #0f172a; }
+        .section-title, .section-subtitle { color: #fff; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 40px 20px; }
+        .contact-info, .contact-form-wrapper { background: #111827; border: 1px solid #1f2937; }
+        .contact-item h4, .contact-item p, .contact-item a { color: #e2e8f0; }
+        .contact-item i { color: #10b981; }
+        .contact-form input, .contact-form textarea { background: #0b1224; color: #e2e8f0; border: 1px solid #334155; }
+        .contact-form label { color: #cbd5e1; }
+        .btn.btn-primary { background: #10b981; border-color: #10b981; }
+        .btn.btn-primary:hover { background: #0ea970; border-color: #0ea970; }
+        .btn.btn-secondary { border-color: #334155; color: #e2e8f0; }
+    </style>
+</head>
+<body>
+    <section id="contact" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title">Kapcsolat</h2>
+            <p class="section-subtitle">Vegyük fel a kapcsolatot és dolgozzunk együtt!</p>
+            <p class="section-subtitle">Küldj egy üzenetet, 24 órán belül válaszolok.</p>
+            <div class="contact-grid">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h3>Elérhetőségek</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:info@szterszkykrisztian.hu">info@szterszkykrisztian.hu</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Telefon</h4>
+                            <a href="tel:+362097123682">+36 20 971 2682</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Helyszín</h4>
+                            <p>Sárszentmihály, Magyarország</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <h3>Küldj üzenetet</h3>
+                    <form id="contactForm" class="contact-form" action="submit_form.php" method="POST">
+                        <div class="form-group">
+                            <label for="name">Név *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Tárgy *</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Üzenet *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Küldés</button>
+                    </form>
+                    <div id="formMessage"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Egyszerű fetch alapú űrlapküldés
+        const contactForm = document.getElementById('contactForm');
+        const formMessage = document.getElementById('formMessage');
+
+        if (contactForm && formMessage) {
+            contactForm.addEventListener('submit', async (e) => {
+                e.preventDefault();
+
+                const formData = new FormData(contactForm);
+                const submitBtn = contactForm.querySelector('button[type="submit"]');
+                const originalBtnText = submitBtn.textContent;
+                submitBtn.textContent = 'Küldés...';
+                submitBtn.disabled = true;
+
+                try {
+                    const response = await fetch('submit_form.php', {
+                        method: 'POST',
+                        body: formData
+                    });
+
+                    const result = await response.json();
+
+                    if (result.success) {
+                        formMessage.className = 'success';
+                        formMessage.textContent = result.message || 'Köszönjük az üzenetet! Hamarosan felveszem Önnel a kapcsolatot.';
+                        contactForm.reset();
+                    } else {
+                        formMessage.className = 'error';
+                        formMessage.textContent = result.message || 'Hiba történt az üzenet küldése során. Kérjük, próbálja újra később.';
+                    }
+                } catch (error) {
+                    formMessage.className = 'error';
+                    formMessage.textContent = 'Hiba történt az üzenet küldése során. Kérjük, próbálja újra később.';
+                    console.error('Form submission error:', error);
+                } finally {
+                    submitBtn.textContent = originalBtnText;
+                    submitBtn.disabled = false;
+
+                    setTimeout(() => {
+                        formMessage.className = '';
+                        formMessage.textContent = '';
+                    }, 5000);
+                }
+            });
+        }
+    </script>
+</body>
+</html>

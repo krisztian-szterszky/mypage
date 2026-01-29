@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Adatkezelési Tájékoztató - Szterszky Krisztián virtuális asszisztens és webfejlesztő szolgáltatás">
+    <meta name="robots" content="noindex, follow">
+    <title>Adatkezelési Tájékoztató - Szterszky Krisztián</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css?v=1">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        .legal-document {
+            max-width: 900px;
+            margin: 80px auto 40px;
+            padding: 40px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .legal-document h1 {
+            color: var(--primary-dark);
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        .legal-document .last-updated {
+            text-align: center;
+            color: var(--secondary-dark);
+            font-style: italic;
+            margin-bottom: 40px;
+        }
+
+        .legal-document h2 {
+            color: var(--primary-dark);
+            font-size: 1.8rem;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid var(--accent-yellow);
+            padding-bottom: 10px;
+        }
+
+        .legal-document h3 {
+            color: var(--secondary-dark);
+            font-size: 1.4rem;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        .legal-document p,
+        .legal-document li {
+            color: #333;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .legal-document ul {
+            margin-left: 20px;
+        }
+
+        .legal-document strong {
+            color: var(--primary-dark);
+        }
+
+        .legal-document table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        .legal-document table th,
+        .legal-document table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        .legal-document table th {
+            background-color: var(--primary-dark);
+            color: white;
+        }
+
+        .legal-document .info-box {
+            background: #f8f9fa;
+            border-left: 4px solid var(--accent-yellow);
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .back-link {
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .back-link a {
+            display: inline-block;
+            padding: 12px 30px;
+            background: var(--accent-yellow);
+            color: var(--primary-dark);
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .back-link a:hover {
+            background: var(--dark-yellow);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="index.html#hero" class="nav-link">Főoldal</a></li>
+                <!-- <li><a href="index.html#about" class="nav-link">Rólam</a></li>
+                <li><a href="index.html#services" class="nav-link">Szolgáltatások</a></li>
+                <li><a href="index.html#portfolio" class="nav-link">Portfólió</a></li>
+                <li><a href="index.html#contact" class="nav-link">Kapcsolat</a></li> -->
+            </ul>
+        </div>
+    </nav>
+
+    <div class="legal-document">
+        <h1>Adatkezelési Tájékoztató</h1>
+        <p class="last-updated">Utolsó frissítés: 2025. október 7.</p>
+
+        <div class="info-box">
+            <p><strong>Adatkezelő neve:</strong> Szterszky Krisztián<br>
+            <strong>Székhely/Telephely:</strong> Sárszentmihály, Magyarország<br>
+            <strong>E-mail cím:</strong> info@szterszkykrisztian.hu<br>
+            <strong>Telefonszám:</strong> +36 20 971 2682<br>
+            <strong>Weboldal:</strong> https://www.szterszkykrisztian.hu</p>
+        </div>
+
+        <h2>1. Bevezetés</h2>
+        <p>Jelen Adatkezelési Tájékoztató (a továbbiakban: Tájékoztató) célja, hogy bemutassa, hogyan kezeli Szterszky Krisztián (a továbbiakban: Adatkezelő) a személyes adatokat weboldalán és szolgáltatásai során. Az Adatkezelő elkötelezett a személyes adatok védelmében és az EU Általános Adatvédelmi Rendeletének (GDPR) való megfelelésben.</p>
+
+        <p>Az adatkezelés az Európai Parlament és Tanács (EU) 2016/679 számú rendelete (általános adatvédelmi rendelet, GDPR) és az információs önrendelkezési jogról és az információszabadságról szóló 2011. évi CXII. törvény (Infotv.) alapján történik.</p>
+
+        <h2>2. Alapvető fogalmak</h2>
+        <ul>
+            <li><strong>Személyes adat:</strong> azonosított vagy azonosítható természetes személyre vonatkozó bármely információ</li>
+            <li><strong>Adatkezelés:</strong> a személyes adatokon végzett bármely művelet vagy műveletek összessége</li>
+            <li><strong>Adatkezelő:</strong> az a természetes vagy jogi személy, aki az adatkezelés céljait és eszközeit meghatározza</li>
+            <li><strong>Érintett:</strong> bármely meghatározott, személyes adat alapján azonosított vagy azonosítható természetes személy</li>
+            <li><strong>Hozzájárulás:</strong> az érintett akaratának önkéntes, konkrét és megfelelő tájékoztatáson alapuló egyértelmű kinyilvánítása</li>
+        </ul>
+
+        <h2>3. Az adatkezelés jogalapja és célja</h2>
+
+        <h3>3.1. Kapcsolatfelvételi űrlap kitöltése</h3>
+        <p><strong>Jogalap:</strong> Az érintett hozzájárulása (GDPR 6. cikk (1) bekezdés a) pont)</p>
+        <p><strong>Cél:</strong> Az érintett által megadott elérhetőségeken történő kapcsolatfelvétel, megkeresésének megválaszolása, szolgáltatásokkal kapcsolatos tájékoztatás nyújtása.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Kezelt adatok köre</th>
+                    <th>Adatkezelés időtartama</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Név, e-mail cím, telefonszám (opcionális), üzenet tartalma</td>
+                    <td>A megkeresés lezárását követő 3 év, vagy törlési kérelem esetén azonnali törlés</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>3.2. Hírlevél feliratkozás</h3>
+        <p><strong>Jogalap:</strong> Az érintett hozzájárulása (GDPR 6. cikk (1) bekezdés a) pont)</p>
+        <p><strong>Cél:</strong> Hírlevelek, tájékoztatók, szakmai tartalmak, ajánlatok küldése az érintett részére.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Kezelt adatok köre</th>
+                    <th>Adatkezelés időtartama</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Név, e-mail cím</td>
+                    <td>A leiratkozásig, vagy törlési kérelem benyújtásáig</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>A hírlevél szolgáltatást a <strong>MailerLite</strong> biztosítja. A MailerLite adatkezelési tájékoztatója elérhető: <a href="https://www.mailerlite.com/legal/privacy-policy" target="_blank" rel="noopener">https://www.mailerlite.com/legal/privacy-policy</a></p>
+
+        <h3>3.3. Szerződéskötés és szolgáltatás teljesítése</h3>
+        <p><strong>Jogalap:</strong> Szerződés teljesítése (GDPR 6. cikk (1) bekezdés b) pont)</p>
+        <p><strong>Cél:</strong> Virtuális asszisztens és webfejlesztési szolgáltatások nyújtása, szerződéses kötelezettségek teljesítése.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Kezelt adatok köre</th>
+                    <th>Adatkezelés időtartama</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Név, e-mail cím, telefonszám, számlázási cím, cégnév (vállalkozás esetén), adószám</td>
+                    <td>Számviteli jogszabályok szerint 8 év</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>3.4. Jogi kötelezettség teljesítése</h3>
+        <p><strong>Jogalap:</strong> Jogi kötelezettség teljesítése (GDPR 6. cikk (1) bekezdés c) pont)</p>
+        <p><strong>Cél:</strong> Számviteli, adózási kötelezettségek teljesítése.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Kezelt adatok köre</th>
+                    <th>Adatkezelés időtartama</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Számlázási adatok: név, cím, adószám, számlaszám</td>
+                    <td>8 év (számvitelről szóló 2000. évi C. törvény alapján)</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>4. Cookie-k (sütik) használata</h2>
+
+        <h3>4.1. Mi az a cookie?</h3>
+        <p>A cookie-k (sütik) kis szöveges fájlok, amelyeket a weboldal a látogató számítógépén vagy mobileszközén tárol. A sütik segítenek emlékezni a beállításokra és javítják a felhasználói élményt.</p>
+
+        <h3>4.2. Milyen sütiket használunk?</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Süti típusa</th>
+                    <th>Cél</th>
+                    <th>Időtartam</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Feltétlenül szükséges sütik</td>
+                    <td>A weboldal alapvető funkcióinak biztosítása (pl. cookie beállítások tárolása)</td>
+                    <td>1 év</td>
+                </tr>
+                <tr>
+                    <td>Teljesítmény sütik</td>
+                    <td>A weboldal használatával kapcsolatos statisztikák gyűjtése (látogatók száma, oldalmegtekintések)</td>
+                    <td>2 év</td>
+                </tr>
+                <tr>
+                    <td>Marketing sütik</td>
+                    <td>Személyre szabott tartalmak, releváns hirdetések megjelenítése</td>
+                    <td>1-2 év</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>4.3. Harmadik féltől származó sütik</h3>
+        <ul>
+            <li><strong>MailerLite:</strong> Hírlevél szolgáltatás, felhasználói tevékenység követése</li>
+            <li><strong>Font Awesome CDN:</strong> Ikonok betöltéséhez szükséges technikai sütik</li>
+        </ul>
+
+        <p>A sütik használatát a weboldal látogatásakor megjelenő süti beállításokban kezelheti. A böngészőben is letilthatja a sütiket, de ez befolyásolhatja a weboldal működését.</p>
+
+        <h2>5. Adattovábbítás, adatfeldolgozók</h2>
+
+        <p>Az Adatkezelő az alábbi adatfeldolgozókat veszi igénybe szolgáltatásai során:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Adatfeldolgozó neve</th>
+                    <th>Tevékenység</th>
+                    <th>Székhely</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>MailerLite</td>
+                    <td>E-mail marketing, hírlevél küldés</td>
+                    <td>UAB "MailerLite", J. Basanaviciaus 15, LT-03108 Vilnius, Litvánia</td>
+                </tr>
+                <tr>
+                    <td>Tárhelyszolgáltató</td>
+                    <td>Weboldal tárhely szolgáltatás, adatbázis kezelés</td>
+                    <td>Tárhely.Eu Kft, Budapest, Magyarország </td>
+                </tr>
+                <tr>
+                    <td>Könyvelő/Könyvelőiroda</td>
+                    <td>Számviteli szolgáltatások</td>
+                    <td>Hufnágel Erzsébet, Székesfehérvár, Magyarország</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>Az Adatkezelő harmadik országba (EU-n kívül) történő adattovábbítást nem végez, kivéve ha az adatfeldolgozó szolgáltatás esetén szükséges (pl. MailerLite), amely esetben a megfelelő garanciák biztosítottak (pl. EU-US Data Privacy Framework).</p>
+
+        <h2>6. Az érintettek jogai</h2>
+
+        <p>Az érintett a személyes adatai kezelésével kapcsolatban az alábbi jogokkal rendelkezik:</p>
+
+        <h3>6.1. Hozzáférési jog</h3>
+        <p>Ön jogosult tájékoztatást kérni arról, hogy személyes adatai kezelés alatt állnak-e, és ha igen, milyen adatokat, milyen jogalapon, milyen célból és mennyi ideig kezelünk.</p>
+
+        <h3>6.2. Helyesbítéshez való jog</h3>
+        <p>Ön kérheti a pontatlan személyes adatok helyesbítését és a hiányos adatok kiegészítését.</p>
+
+        <h3>6.3. Törléshez való jog ("elfelejtetéshez való jog")</h3>
+        <p>Ön kérheti személyes adatainak törlését, ha:</p>
+        <ul>
+            <li>Az adatokra már nincs szükség abból a célból, amelyből gyűjtöttük</li>
+            <li>Visszavonja a hozzájárulását</li>
+            <li>Tiltakozik az adatkezelés ellen</li>
+            <li>Személyes adatait jogellenesen kezeltük</li>
+        </ul>
+
+        <h3>6.4. Adatkezelés korlátozásához való jog</h3>
+        <p>Ön kérheti az adatkezelés korlátozását, ha:</p>
+        <ul>
+            <li>Vitatja a személyes adatok pontosságát</li>
+            <li>Az adatkezelés jogellenes</li>
+            <li>Tiltakozik az adatkezelés ellen</li>
+        </ul>
+
+        <h3>6.5. Adathordozhatósághoz való jog</h3>
+        <p>Ön jogosult arra, hogy az Ön által rendelkezésünkre bocsátott személyes adatokat tagolt, széles körben használt, géppel olvasható formátumban megkapja, és ezeket az adatokat egy másik adatkezelőnek továbbítsa.</p>
+
+        <h3>6.6. Tiltakozáshoz való jog</h3>
+        <p>Ön jogosult arra, hogy a saját helyzetével kapcsolatos okokból bármikor tiltakozzon személyes adatainak jogos érdeken alapuló kezelése ellen.</p>
+
+        <h3>6.7. Hozzájárulás visszavonásához való jog</h3>
+        <p>Amennyiben az adatkezelés hozzájáruláson alapul, Ön bármikor jogosult a hozzájárulását visszavonni. A visszavonás nem érinti a visszavonás előtt a hozzájárulás alapján végrehajtott adatkezelés jogszerűségét.</p>
+
+        <h3>6.8. Panasztételhez való jog</h3>
+        <p>Ön jogosult arra, hogy panaszt tegyen a felügyeleti hatóságnál, ha úgy véli, hogy a személyes adatai kezelése megsérti a GDPR-t.</p>
+
+        <div class="info-box">
+            <p><strong>Nemzeti Adatvédelmi és Információszabadság Hatóság (NAIH)</strong><br>
+            Székhely: 1055 Budapest, Falk Miksa utca 9-11.<br>
+            Postacím: 1363 Budapest, Pf. 9.<br>
+            Telefon: +36 (1) 391-1400<br>
+            E-mail: ugyfelszolgalat@naih.hu<br>
+            Weboldal: <a href="https://www.naih.hu" target="_blank" rel="noopener">https://www.naih.hu</a></p>
+        </div>
+
+        <h2>7. Jogok gyakorlása</h2>
+
+        <p>Az érintett jogait az alábbi módokon gyakorolhatja:</p>
+        <ul>
+            <li><strong>E-mail:</strong> info@szterszkykrisztian.hu</li>
+            <li><strong>Telefonon:</strong> +36 20 971 2682</li>
+            <li><strong>Postai úton:</strong> Szterszky Krisztián, 8143, Sárszentmihály, Harangvirág utca 17, Magyarország</li>
+        </ul>
+
+        <p>Az Adatkezelő az érintett kérelmét legkésőbb 30 napon belül teljesíti. Szükség esetén (a kérelem bonyolultsága vagy száma miatt) ez a határidő további 60 nappal meghosszabbítható.</p>
+
+        <h2>8. Adatbiztonság</h2>
+
+        <p>Az Adatkezelő a személyes adatok biztonságát a következő intézkedésekkel biztosítja:</p>
+        <ul>
+            <li>HTTPS titkosított kapcsolat használata a weboldalon</li>
+            <li>Jelszóval védett adminisztrációs felületek</li>
+            <li>Rendszeres biztonsági mentések készítése</li>
+            <li>Tűzfal és vírusvédelem alkalmazása</li>
+            <li>Hozzáférés korlátozása (csak az Adatkezelő és megbízott adatfeldolgozók férhetnek hozzá)</li>
+            <li>SSL tanúsítvány használata</li>
+            <li>Adatbázis védelem és titkosítás</li>
+        </ul>
+
+        <h2>9. Kiskorúak adatainak védelme</h2>
+
+        <p>Az Adatkezelő weboldalát és szolgáltatásait 16 év alatti kiskorúak csak szülői vagy törvényes képviselői hozzájárulással vehetik igénybe. Az Adatkezelő nem gyűjt tudatosan 16 év alatti személyektől adatokat.</p>
+
+        <h2>10. Automatizált döntéshozatal és profilalkotás</h2>
+
+        <p>Az Adatkezelő nem alkalmaz automatizált döntéshozatalt, beleértve a profilalkotást sem, amely az érintettre nézve joghatással járna vagy őt hasonlóképpen jelentős mértékben érintené.</p>
+
+        <h2>11. Adatvédelmi incidens kezelése</h2>
+
+        <p>Adatvédelmi incidens esetén (pl. adatszivárgás, illetéktelen hozzáférés) az Adatkezelő:</p>
+        <ul>
+            <li>Indokolatlan késedelem nélkül, legkésőbb 72 órán belül bejelenti az incidest a NAIH-nak</li>
+            <li>Amennyiben az incidens valószínűsíthetően magas kockázattal jár az érintettek jogaira, késedelem nélkül tájékoztatja az érintetteket</li>
+            <li>Megteszi a szükséges intézkedéseket az incidens kezelésére és a károk enyhítésére</li>
+        </ul>
+
+        <h2>12. Adatkezelési tájékoztató módosítása</h2>
+
+        <p>Az Adatkezelő fenntartja a jogot, hogy jelen Tájékoztatót egyoldalúan módosítsa. A módosításról az érintetteket e-mailben vagy a weboldalon történő közzététellel értesíti. A módosítások a közzététel napján lépnek hatályba.</p>
+
+        <p>Az aktuális verzió mindig elérhető a weboldalon: <a href="https://www.szterszkykristian.hu/adatkezelesi-tajekoztato.html">https://www.szterszkykristian.hu/adatkezelesi-tajekoztato.html</a></p>
+
+        <h2>13. Kapcsolat</h2>
+
+        <p>Amennyiben kérdése van a jelen Tájékoztatóval vagy az adatkezeléssel kapcsolatban, kérjük, vegye fel velünk a kapcsolatot:</p>
+
+        <div class="info-box">
+            <p><strong>Szterszky Krisztián</strong><br>
+            E-mail: info@szterszkykrisztian.hu<br>
+            Telefon: +36 20 971 2682<br>
+            Weboldal: https://www.szterszkykrisztian.hu</p>
+        </div>
+
+        <h2>14. Hatálybalépés</h2>
+
+        <p>Jelen Adatkezelési Tájékoztató 2025. október 7. napján lép hatályba.</p>
+
+        <hr style="margin: 40px 0; border: 1px solid #ddd;">
+
+        <p style="text-align: center; color: #666; font-size: 0.9rem;">
+            <em>Ez az Adatkezelési Tájékoztató az Európai Unió 2016/679 számú általános adatvédelmi rendelete (GDPR)
+            és az információs önrendelkezési jogról és az információszabadságról szóló 2011. évi CXII. törvény alapján készült.</em>
+        </p>
+
+        <div class="back-link">
+            <a href="index.html"><i class="fas fa-arrow-left"></i> Vissza a főoldalra</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Szterszky Krisztián. Minden jog fenntartva.</p>
+            <div class="footer-links">
+                <a href="index.html#hero">Főoldal</a>
+                <a href="index.html#about">Rólam</a>
+                <a href="index.html#services">Szolgáltatások</a>
+                <a href="impresszum.html">Impresszum</a>
+                <a href="adatkezelesi-tajekoztato.html">Adatkezelés</a>
+                <a href="javascript:void(0)" onclick="reopenCookieSettings()"><i class="fas fa-cookie-bite"></i> Cookie beállítások</a>
+                <a href="index.html#contact">Kapcsolat</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

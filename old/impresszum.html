@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Impresszum - Szterszky Krisztián virtuális asszisztens és webfejlesztő szolgáltatás">
+    <meta name="robots" content="noindex, follow">
+    <title>Impresszum - Szterszky Krisztián</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css?v=1">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        .legal-document {
+            max-width: 900px;
+            margin: 80px auto 40px;
+            padding: 40px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .legal-document h1 {
+            color: var(--primary-dark);
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        .legal-document .last-updated {
+            text-align: center;
+            color: var(--secondary-dark);
+            font-style: italic;
+            margin-bottom: 40px;
+        }
+
+        .legal-document h2 {
+            color: var(--primary-dark);
+            font-size: 1.8rem;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid var(--accent-yellow);
+            padding-bottom: 10px;
+        }
+
+        .legal-document h3 {
+            color: var(--secondary-dark);
+            font-size: 1.4rem;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        .legal-document p,
+        .legal-document li {
+            color: #333;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .legal-document ul {
+            margin-left: 20px;
+        }
+
+        .legal-document strong {
+            color: var(--primary-dark);
+        }
+
+        .legal-document table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        .legal-document table th,
+        .legal-document table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        .legal-document table th {
+            background-color: var(--primary-dark);
+            color: white;
+        }
+
+        .legal-document .info-box {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--secondary-dark) 100%);
+            color: white;
+            padding: 30px;
+            margin: 30px 0;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        .legal-document .info-box h3 {
+            color: var(--accent-yellow);
+            margin-top: 0;
+        }
+
+        .legal-document .info-box p {
+            color: white;
+            margin: 0;
+            line-height: 1.8;
+        }
+
+        .legal-document .info-box a {
+            color: var(--accent-yellow);
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .legal-document .info-box a:hover {
+            color: var(--dark-yellow);
+            text-decoration: underline;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .contact-card {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid var(--accent-yellow);
+            transition: all 0.3s ease;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .contact-card i {
+            font-size: 2rem;
+            color: var(--accent-yellow);
+            margin-bottom: 10px;
+        }
+
+        .contact-card h3 {
+            margin: 10px 0;
+            color: var(--primary-dark);
+            font-size: 1.1rem;
+        }
+
+        .contact-card p {
+            margin: 5px 0;
+            color: var(--secondary-dark);
+        }
+
+        .contact-card a {
+            color: var(--primary-dark);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-card a:hover {
+            color: var(--accent-yellow);
+        }
+
+        .back-link {
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        .back-link a {
+            display: inline-block;
+            padding: 12px 30px;
+            background: var(--accent-yellow);
+            color: var(--primary-dark);
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .back-link a:hover {
+            background: var(--dark-yellow);
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 768px) {
+            .legal-document {
+                margin: 60px 20px 20px;
+                padding: 25px;
+            }
+
+            .legal-document h1 {
+                font-size: 2rem;
+            }
+
+            .legal-document h2 {
+                font-size: 1.5rem;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="index.html#hero" class="nav-link">Főoldal</a></li>
+                <!-- <li><a href="index.html#about" class="nav-link">Rólam</a></li>
+                <li><a href="index.html#services" class="nav-link">Szolgáltatások</a></li>
+                <li><a href="index.html#portfolio" class="nav-link">Portfólió</a></li>
+                <li><a href="index.html#contact" class="nav-link">Kapcsolat</a></li> -->
+            </ul>
+        </div>
+    </nav>
+
+    <div class="legal-document">
+        <h1>Impresszum</h1>
+        <p class="last-updated">Utolsó frissítés: 2025. október 7.</p>
+
+        <div class="info-box">
+            <h3><i class="fas fa-building"></i> Szolgáltató adatai</h3>
+            <p><strong>Név:</strong> Szterszky Krisztián<br>
+            <strong>Székhely:</strong> Sárszentmihály, Magyarország<br>
+            <strong>E-mail:</strong> <a href="mailto:info@szterszkykrisztian.hu">info@szterszkykrisztian.hu</a><br>
+            <strong>Telefon:</strong> <a href="tel:+36209712682">+36 20 971 2682</a><br>
+            <strong>Weboldal:</strong> <a href="https://www.szterszkykrisztian.hu" target="_blank">https://www.szterszkykrisztian.hu</a></p>
+        </div>
+
+        <h2>1. Szolgáltatás működtetője</h2>
+        <p>Jelen weboldal (<a href="https://www.szterszkykrisztian.hu">www.szterszkykrisztian.hu</a>) üzemeltetője és a szolgáltatás nyújtója:</p>
+
+        <p><strong>Szterszky Krisztián</strong> egyéni vállalkozó</p>
+        <strong>Adószám:</strong> 91462460-1-27<br>
+        <strong>Nyilvántartásba vevő hatóság:</strong> Nemzeti Adó- és Vámhivatal Központi Irányítás, Budapest</p>
+
+        <div class="contact-grid">
+            <div class="contact-card">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>Székhely</h3>
+                <p>Sárszentmihály, Harangvirág utca 17<br>Magyarország</p>
+            </div>
+
+            <div class="contact-card">
+                <i class="fas fa-envelope"></i>
+                <h3>E-mail cím</h3>
+                <p><a href="mailto:info@szterszkykrisztian.hu">info@szterszkykrisztian.hu</a></p>
+            </div>
+
+            <div class="contact-card">
+                <i class="fas fa-phone"></i>
+                <h3>Telefonszám</h3>
+                <p><a href="tel:+36301234567">+36 20 971 2682</a></p>
+            </div>
+
+            <div class="contact-card">
+                <i class="fas fa-globe"></i>
+                <h3>Domain</h3>
+                <p>szterszkykrisztian.hu</p>
+            </div>
+        </div>
+
+        <h2>2. Tevékenységi kör</h2>
+        <p>A weboldal az alábbi szolgáltatásokat nyújtja:</p>
+        <ul>
+            <li><i class="fas fa-check" style="color: var(--accent-yellow);"></i> <strong>Virtuális asszisztens szolgáltatások:</strong> Adminisztratív támogatás, email kezelés, naptárszervezés, adatbevitel, social media menedzsment, ügyfélkapcsolat kezelés</li>
+            <li><i class="fas fa-check" style="color: var(--accent-yellow);"></i> <strong>Webfejlesztés:</strong> Egyedi weboldalak készítése, reszponzív dizájn, SEO optimalizálás, e-commerce megoldások, weboldal karbantartás</li>
+            <li><i class="fas fa-check" style="color: var(--accent-yellow);"></i> <strong>Online vállalkozás támogatás:</strong> Stratégiai tanácsadás, digitális marketing, online jelenlét kiépítése</li>
+        </ul>
+
+        <h2>3. Szerzői jogok</h2>
+        <p>A weboldal teljes tartalma, beleértve a szövegeket, képeket, grafikákat, logókat, dizájnelemeket, szerzői jogi védelem alatt áll. A weboldal tartalmának másolása, terjesztése, módosítása csak a szolgáltató előzetes írásbeli engedélyével lehetséges.</p>
+
+        <p><strong>© 2025 Szterszky Krisztián - Minden jog fenntartva.</strong></p>
+
+        <h2>4. Tárhelyszolgáltató</h2>
+        <p>A weboldal tárhelyszolgáltatását az alábbi szolgáltató biztosítja:</p>
+
+        <div class="info-box">
+            <h3><i class="fas fa-server"></i> Hosting szolgáltató</h3>
+            <p><strong>Név:</strong> Tárhely.Eu Kft<br>
+            <strong>Székhely:</strong> Budapest<br>
+            <strong>Weboldal:</strong> https://tarhely.eu/</p>
+            <p style="margin-top: 15px; font-size: 0.9rem; font-style: italic;">
+                <i class="fas fa-info-circle"></i> 
+            </p>
+        </div>
+
+        <h2>5. Domain regisztrátor</h2>
+        <p><strong>Domain:</strong> szterszkykrisztian.hu<br>
+        <strong>Regisztrátor:</strong> Tárhely.Eu Kft<br>
+        <strong>Regisztráció dátuma:</strong> 2025.10.12</p>
+
+        <h2>6. Technikai információk</h2>
+        <p>A weboldal az alábbi technológiákkal készült:</p>
+        <ul>
+            <li>HTML5, CSS3, JavaScript (ES6+)</li>
+            <li>PHP backend űrlapkezeléshez</li>
+            <li>MySQL adatbázis</li>
+            <li>Font Awesome ikonok</li>
+            <li>MailerLite hírlevél szolgáltatás</li>
+        </ul>
+
+        <h2>7. Felelősség korlátozása</h2>
+        <p>A szolgáltató fenntartja a jogot, hogy a weboldalon található információkat bármikor, előzetes értesítés nélkül megváltoztassa vagy frissítse. A weboldal használatával kapcsolatos minden felelősség a felhasználót terheli.</p>
+
+        <p>A szolgáltató nem vállal felelősséget:</p>
+        <ul>
+            <li>A weboldalon található információk pontosságáért, teljességéért vagy naprakészségéért</li>
+            <li>A weboldal folyamatos működéséért, megszakítás nélküli elérhetőségéért</li>
+            <li>Harmadik féltől származó tartalomért vagy linkekért</li>
+            <li>A weboldal használatából eredő esetleges károkért</li>
+        </ul>
+
+        <h2>8. Külső linkek</h2>
+        <p>A weboldalon található külső linkek harmadik felek weboldalaihoz vezetnek. A szolgáltató nem vállal felelősséget ezen külső oldalak tartalmáért, működéséért vagy adatkezelési gyakorlatáért.</p>
+
+        <h2>9. Jogviták rendezése</h2>
+        <p>A szolgáltató és a felhasználók között esetlegesen felmerülő vitás kérdéseket elsősorban békés úton, tárgyalás útján kell rendezni.</p>
+
+        <p>Amennyiben a felek nem tudnak megegyezni, a jogvita elbírálására a magyar jog az irányadó, és a hatáskörrel rendelkező magyar bíróság illetékes.</p>
+
+        <div class="info-box">
+            <h3><i class="fas fa-gavel"></i> Fogyasztóvédelmi információk</h3>
+            <p><strong>Békéltető testület:</strong></p>
+            <p>Budapesti Békéltető Testület<br>
+            Cím: 1016 Budapest, Krisztina krt. 99.<br>
+            Telefon: +36 (1) 488-2131<br>
+            E-mail: bekelteto.testulet@bkik.hu<br>
+            Weboldal: <a href="https://www.bekeltetes.hu" target="_blank">www.bekeltetes.hu</a></p>
+        </div>
+
+        <h2>10. Panaszkezelés</h2>
+        <p>Amennyiben a szolgáltatással kapcsolatban panasza merül fel, kérjük, jelezze az alábbi elérhetőségeken:</p>
+
+        <ul>
+            <li><strong>E-mail:</strong> <a href="mailto:info@szterszkykrisztian.hu">info@szterszkykrisztian.hu</a></li>
+            <li><strong>Telefon:</strong> <a href="tel:+36209712682">+36 20 971 2682</a></li>
+        </ul>
+
+        <p>A beérkezett panaszokat 30 napon belül megválaszoljuk, és törekszünk azok mielőbbi megoldására.</p>
+
+        <h2>11. Adatvédelem</h2>
+        <p>A személyes adatok kezelésével kapcsolatos részletes információk az <a href="adatkezelesi-tajekoztato.html" style="color: var(--accent-yellow); text-decoration: underline;">Adatkezelési Tájékoztatóban</a> találhatók.</p>
+
+        <h2>12. Kapcsolat</h2>
+        <p>Kérdés, észrevétel vagy ajánlatkérés esetén vegye fel velünk a kapcsolatot az alábbi elérhetőségeken:</p>
+
+        <div class="contact-grid">
+            <div class="contact-card">
+                <i class="fas fa-envelope"></i>
+                <h3>E-mail</h3>
+                <p><a href="mailto:info@szterszkykrisztian.hu">info@szterszkykrisztian.hu</a></p>
+            </div>
+
+            <div class="contact-card">
+                <i class="fas fa-phone"></i>
+                <h3>Telefon</h3>
+                <p><a href="tel:+36209712682">+36 20 971 2682</a></p>
+            </div>
+
+            <div class="contact-card">
+                <i class="fab fa-linkedin"></i>
+                <h3>LinkedIn</h3>
+                <p><a href="https://www.linkedin.com/in/krisztianszterszky/" target="_blank" rel="noopener">Profilom megtekintése</a></p>
+            </div>
+
+            <div class="contact-card">
+                <i class="fab fa-facebook"></i>
+                <h3>Facebook</h3>
+                <p><a href="https://www.facebook.com/profile.php?id=61581389955121" target="_blank" rel="noopener">Oldalunk követése</a></p>
+            </div>
+        </div>
+
+        <hr style="margin: 40px 0; border: 1px solid #ddd;">
+
+        <p style="text-align: center; color: #666; font-size: 0.9rem;">
+            <em>Ez az impresszum az elektronikus kereskedelmi szolgáltatások, valamint az információs társadalommal összefüggő szolgáltatások egyes kérdéseiről szóló 2001. évi CVIII. törvény és az Európai Unió vonatkozó rendeleteinek megfelelően készült.</em>
+        </p>
+
+        <div class="back-link">
+            <a href="index.html"><i class="fas fa-arrow-left"></i> Vissza a főoldalra</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Szterszky Krisztián. Minden jog fenntartva.</p>
+            <div class="footer-links">
+                <a href="index.html#hero">Főoldal</a>
+                <a href="index.html#about">Rólam</a>
+                <a href="index.html#services">Szolgáltatások</a>
+                <a href="impresszum.html">Impresszum</a>
+                <a href="adatkezelesi-tajekoztato.html">Adatkezelés</a>
+                <a href="javascript:void(0)" onclick="reopenCookieSettings()"><i class="fas fa-cookie-bite"></i> Cookie beállítások</a>
+                <a href="index.html#contact">Kapcsolat</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
